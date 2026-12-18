@@ -1,0 +1,54 @@
+h1{
+    color:aquamarine;
+    text-align: center;
+    text-transform: uppercase;
+}
+p{
+    color: rebeccapurple;
+    font-size: 25px;
+}
+.list-1{
+    color: red;
+}
+.list-2{
+    color: green;
+}
+.list-3{
+    color: yellowgreen;
+}
+.big-div{
+    width: 100%;
+    height: 60vh; 
+     display: flex;
+    justify-content: space-between;
+}
+.div1, .div2, .div3, .div4{
+    width:24.8%;
+    height: inherit;
+   
+}
+.div1{
+    background-color: goldenrod;
+}
+.div2{
+    background-color: olivedrab;
+}
+.div3{
+    background-color: orange;
+}
+.div4{
+    background-color: teal;
+}
+.div5, .div6, .div7{
+    width: 33.3%;
+    height: 50vh;
+}
+.div5{
+    background-color: blueviolet;
+}
+.div6{
+    background-color: antiquewhite;
+}
+.div7{
+    background-color: darkcyan;
+}
